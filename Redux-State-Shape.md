@@ -1,7 +1,8 @@
 ## SonicCloud State Shape
+
 store = {
     session: {},
-    songs: {
+    songDetail: {
         songId: {
                 songData,
                 user: {userData of author},
@@ -14,20 +15,15 @@ store = {
                             commentData,
                             user: {userData of author}
                     },
+                    
                 }
         }
     },
-    comments: {
-        commentId: {
-            commentData,
-            user: {userData of author},
-            song: 
-        },
-    },
-    playlists: {
-        playlistId: {
-            playlistData,
+    allAlbums: {
+        albumId: {
+            albumData,
             user: {userData of author}
         },
+        
     }
 }
