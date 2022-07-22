@@ -5,3 +5,6 @@ Welcome to SonicCloud!
 ## [Redux State Shape](https://github.com/alice886/authenticate-me-SonicCloud/wiki/Redux-State-Shape)
 
 ## [Feature List](https://github.com/alice886/authenticate-me-SonicCloud/wiki/Features-List)
+* Feature: Songs CRUD - Required 1st feature with Full CRUD
+* Feature: Comments
+* Feature: Playlists
