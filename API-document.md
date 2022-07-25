@@ -155,7 +155,7 @@ user's information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: '/users/signup'
+  * URL: '/api/users/signup'
   * Headers:
     * Content-Type: application/json
   * Body:
