@@ -5,10 +5,12 @@ store = {
     currentUser: {
       songDetail: {
           songId: {
-                  songData,
-                  user: {userData of author},
+                  id,
+                  userId: {userData of author},
+                  title,
+                  description,
                   album: {
-                      albumData,
+                      albumId,
                       user: {userData of author}
                   }
                   comments: {
@@ -19,10 +21,12 @@ store = {
                   }
           }
       },
-       allAlbums: {
-          albumId: {
-              albumData,
-              user: {userData of author}
+       album: {
+          id: {
+              albumId,
+              userId: {userData of author},
+              title,
+              description
           },
       }
     }
