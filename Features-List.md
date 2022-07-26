@@ -4,11 +4,11 @@
 * **UPDATE** - Logged-in users can update a song.
 * **DELETE** - Logged-in users can delete a song.
 
-## Feature: Comments
-* **CREATE** - Logged-in users can post comments.
-* **READ** - Logged-in users can read comments on a song.
-* **UPDATE** - Logged-in users can update a posted comment.
-* **DELETE** - Logged-in users can delete a posted comment.
+## Feature: Albums
+* **CREATE** - Logged-in users can create an album.
+* **READ** - Logged-in users can search for an album.
+* **UPDATE** - Logged-in users can update an album.
+* **DELETE** - Logged-in users can delete an album.
 
 ## Feature: Playlists
 * **CREATE** - Logged-in users can create a playlist.
