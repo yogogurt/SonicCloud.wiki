@@ -7,11 +7,11 @@
 
 ## [Redux State Shape](https://github.com/alice886/authenticate-me-SonicCloud/wiki/Redux-State-Shape)
 * User
-* Song Details
 * Albums
+* Song
 * Playlists
 
 ## [Feature List](https://github.com/alice886/authenticate-me-SonicCloud/wiki/Features-List)
-* Feature: Songs CRUD - Required 1st feature with Full CRUD
-* Feature: Albums
+* Feature: Albums CRUD - Required 1st feature with Full CRUD
+* Feature: Songs
 * Feature: Playlists
