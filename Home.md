@@ -1,5 +1,4 @@
 # SonicCloud is a clone of SoundCloud
-* 🔗 -  [https://soniccloud.herokuapp.com/](https://soniccloud.herokuapp.com/)
 
 ## [db Schema](https://github.com/alice886/authenticate-me-SonicCloud/wiki/db-Schema)
 
